@@ -15,7 +15,7 @@ I'll likely release the source-code once the AI copying dies down a little bit.
 ## Downloads in each release
 
 <!-- downloads: written by ghrelease.py -->
-Files in the latest release, 0.12.0:
+Files in the latest release, 0.12.1:
 
 | File | For |
 |---|---|
